@@ -42,13 +42,13 @@
 
 Referencing Historical Context Analysis findings.
 
-- **[Documented Historical Harm:](/templates/hcat.md)** (e.g., "History of gender-based salary disparities in the technology sector.")
+- **[Documented Historical Harm:](./hcat.md)** (e.g., "History of gender-based salary disparities in the technology sector.")
 - **Identified Proxies:** (e.g., "Years of Experience" may act as a proxy for age/parental leave.)
 - **Mandatory Requirement:** (e.g., "Must achieve 0.8 Disparity Ratio for Gender.")
 
 ## 2. Metric Selection Logic
 
-Based on the [FDST Decision Tree](/components/fairness-definition-selection.md).
+Based on the [FDST Decision Tree](../components/fairness-definition-selection.md).
 
 - **Primary Fairness Metric:** [Insert Selected Metric]
 - **Formula:** $[Insert LaTeX Math]$
@@ -75,7 +75,7 @@ Achieving [Primary Metric] while maintaining [Incompatible Metric] is mathematic
 
 Establishing accountability.
 
-- **Review Cadence:** Quarterly (Next Review: April 2026)
+- **Review Cadence:** Quarterly (Next Review: [Enter Date])
 - **Trigger for Re-selection:** Any change in training data source or a change in local employment law.
 - **Lead Architect Sign-off:** __________________________
 - **Compliance Lead Sign-off:** __________________________

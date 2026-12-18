@@ -1,23 +1,19 @@
 # AI Fairness Audit Playbook
 
-A practical framework for evaluating and mitigating bias in AI systems, developed as a college course project. This playbook turns theoretical fairness concepts into actionable assessments and templates teams can use to run standardized audits.
+**Version 1.1** · Part of the AI Fairness Playbook series: Audit → [Intervention](https://github.com/Trepolia/Fairness-Intervention-Playbook) → [Implementation](https://github.com/Trepolia/Fairness-Implementation-Playbook)
 
-## 📋 Table of Contents
-- [🎯 Overview](#overview)
-- [🏗️ Architecture](#architecture)
-- [📁 Project Structure](#project-structure)
-- [🚀 Quick Start](#quick-start)
-- [📖 Documentation](#documentation)
-- [🔧 Components](#components)
-- [📊 Case Studies](#case-studies)
-- [🛠️ Tools & Templates](#tools--templates)
-- [📈 Evaluation Framework](#evaluation-framework)
-- [🤝 Contributing](#contributing)
-- [📄 License](#license)
-- [🙏 Acknowledgments](#acknowledgments)
-- [📞 Contact](#contact)
+A practical framework for evaluating bias in AI systems. This playbook turns theoretical fairness concepts into actionable assessments and templates teams can use to run standardized audits.
 
-## 🎯 Overview
+## Table of Contents
+- [Overview](#overview)
+- [Project Structure](#project-structure)
+- [Quick Start](#quick-start)
+- [Components and Templates](#components-and-templates)
+- [Disclaimer](#disclaimer)
+- [License](#license)
+
+## Overview
+
 
 ### Vision
 
@@ -37,28 +33,32 @@ This project establishes a standardized, scalable framework for AI fairness asse
 - **Operational Efficiency**: Standardized processes reduce audit time and ambiguity.
 - **Brand Protection**: Maintains institutional trust through ethical AI practices.
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 AI-Fairness-Audit-Playbook/
-├── ai-fairness-audit-playbook.md     # Main framework documentation
+├── ai-fairness-audit-playbook.md     # Main framework: workflow, tiers, glossary
 ├── README.md                         # This file
-├── components/                       # Core assessment tools and guides
+├── CHANGELOG.md                      # Version history
+├── LICENSE                           # CC BY-NC 4.0
+├── components/                       # Guidance for each audit stage
 │   ├── historical-context-assessment.md
 │   ├── fairness-definition-selection.md
 │   ├── bias-source-identification.md
 │   └── fairness-metrics.md
-├── case-study/                       # Case study files (if present)
-├── templates/                        # Assessment templates (HCAT, FDST, etc.)
-└── LICENSE
+└── templates/                        # Fill-in templates for each stage
+    ├── hcat.md
+    ├── fdst.md
+    ├── bsit.md
+    └── fairness-metrics.md
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Basic understanding of AI/ML concepts.
 - Familiarity with fairness metrics and bias detection.
-- Python environment recommended for metric calculations (optional).
+- A Python environment (for example with Fairlearn or AIF360) if you want to calculate metrics yourself.
 
 ### Getting Started
 1. Clone the repository
@@ -67,10 +67,30 @@ git clone https://github.com/Trepolia/AI-Fairness-Audit-Playbook.git
 cd AI-Fairness-Audit-Playbook
 ```
 
-2. Read the Main Framework
-- Start with `ai-fairness-audit-playbook.md` for a full overview and workflow.
+2. Read the [main framework](./ai-fairness-audit-playbook.md) for the full workflow.
 
-3. Choose an Assessment Tier
-- Essential (≈4 hours): Quick checklist and automated checks.
-- Standard (1–2 days): Full audit for medium-risk systems.
-- Advanced (3–5 days): In-depth audit for high-risk/regulatory domains.
+3. Choose an assessment tier
+- Essential (≈4 hours): quick checklist and automated checks.
+- Standard (1–2 days): full audit for medium-risk systems.
+- Advanced (3–5 days): in-depth audit for high-risk or regulated domains.
+
+4. Work through the four stages in order, filling in the template for each one.
+
+## Components and Templates
+
+| Stage | Guidance | Template | Output |
+|---|---|---|---|
+| 1. Historical Context Assessment (HCAT) | [Component](./components/historical-context-assessment.md) | [Template](./templates/hcat.md) | Historical risk patterns and risk matrix |
+| 2. Fairness Definition Selection (FDST) | [Component](./components/fairness-definition-selection.md) | [Template](./templates/fdst.md) | Chosen fairness definition and documented trade-offs |
+| 3. Bias Source Identification (BSIT) | [Component](./components/bias-source-identification.md) | [Template](./templates/bsit.md) | Prioritised bias sources across the ML lifecycle |
+| 4. Fairness Metrics | [Component](./components/fairness-metrics.md) | [Template](./templates/fairness-metrics.md) | Metric results, confidence levels and pass/fail decision |
+
+When the audit finds issues, continue with the [Fairness Intervention Playbook](https://github.com/Trepolia/Fairness-Intervention-Playbook).
+
+## Disclaimer
+
+This playbook is a practical methodology, not legal advice. Regulatory references (EU AI Act, NIST AI RMF and others) should be confirmed with qualified counsel for your system and jurisdiction.
+
+## License
+
+Licensed under [CC BY-NC 4.0](./LICENSE). See [CHANGELOG](./CHANGELOG.md) for version history.
