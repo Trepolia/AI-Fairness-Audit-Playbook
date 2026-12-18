@@ -1,8 +1,8 @@
-# AI Fairness Audit Playbook (v1.0)
+# AI Fairness Audit Playbook (v1.1)
 
 **Owner:** AI Governance Team
 **Target Audience:** Engineering Leads, Data Scientists, PMs
-**Last Updated:** January 2026
+**Last Updated:** December 2026
 
 ## 1. Vision & Purpose
 This Playbook establishes a centralized, standardized framework for evaluating and mitigating bias across an organization's AI portfolio. By integrating qualitative historical research (HCAT — Historical Context Assessment Tool) with quantitative validation, teams can produce defensible, auditable fairness assessments.
@@ -47,7 +47,7 @@ graph TD
 ## 3. Implementation Guidelines
 ### Organizational Integration
 * **Time Requirement:** Initial audit: 3–5 days; Retraining audits: 1 day.
-* **Expertise:** Designed for L3+ Engineers. Staff Fairness Engineer consultation required for "Red Zone" disparities (>15%).
+* **Expertise:** Designed for experienced data scientists and ML engineers. Consult a senior fairness specialist (internal or external) for "Red Zone" disparities (>15%).
 * **Tooling:** Integrate with existing CI/CD via Python (Fairlearn/AIF360) and documentation using model cards.
 
 ### Tiered Implementation Approach
@@ -73,6 +73,21 @@ graph TD
 * **Regression:** Use bounded group loss or R-squared disparity.
 
 ## 4. Glossary
-Definitions are provided for key terms (AI Fairness Audit Playbook, BSIT, HCAT, FDST, bounded group loss, etc.) to ensure clarity across teams.
+| Term | Definition |
+|---|---|
+| **HCAT** | Historical Context Assessment Tool: Stage 1, which documents historical discrimination patterns relevant to the system's domain and turns them into a risk matrix. |
+| **FDST** | Fairness Definition Selection Tool: Stage 2, which selects the fairness definition(s) the system must satisfy and records the trade-offs. |
+| **BSIT** | Bias Source Identification Tool: Stage 3, which locates where bias enters the ML lifecycle (data, labels, model, evaluation, deployment). |
+| **Fairness Metrics Tool** | Stage 4, which calculates disparities with confidence levels and gives a pass/fail decision. |
+| **Demographic parity** | Positive-outcome rates are equal across groups. |
+| **Equal opportunity** | True-positive rates are equal across groups. |
+| **Equalized odds** | Both true-positive and false-positive rates are equal across groups. |
+| **Predictive parity** | Precision (positive predictive value) is equal across groups. |
+| **Disparate impact ratio** | Positive-outcome rate of the disadvantaged group divided by that of the advantaged group; values below 0.8 are a common warning threshold (the "four-fifths rule"). |
+| **Bounded group loss** | A regression fairness criterion: the loss for every group must stay below a set bound. |
+| **Intersectional analysis** | Evaluating fairness for combinations of attributes (e.g. gender × age), not only for each attribute alone. |
+| **Red Zone** | A disparity above 15%, which requires senior review before deployment. |
 
 ---
+
+> **Not legal advice.** Regulatory references are for orientation only; confirm obligations with qualified counsel.
